@@ -1,5 +1,4 @@
 body { background-color: lightblue; }
-
 body { font-family: system-ui, sans-serif; line-height: 1.6; color: #1d2733; margin: 0; }
 header { background: #123a4a; color: #fff; padding: 0.8rem 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
 header nav a { color: #bfe6f2; margin-right: 0.9rem; text-decoration: none; }
