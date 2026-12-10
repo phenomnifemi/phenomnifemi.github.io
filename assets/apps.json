@@ -1,0 +1,34 @@
+{
+  "apps": [
+    {
+      "name": "Notes",
+      "category": "Productivity",
+      "version": "2.1",
+      "size_mb": 12
+    },
+    {
+      "name": "Browser",
+      "category": "Internet",
+      "version": "5.0",
+      "size_mb": 85
+    },
+    {
+      "name": "Media Player",
+      "category": "Media",
+      "version": "3.4",
+      "size_mb": 40
+    },
+    {
+      "name": "Terminal",
+      "category": "System",
+      "version": "1.8",
+      "size_mb": 6
+    },
+    {
+      "name": "Photo Viewer",
+      "category": "Media",
+      "version": "1.3",
+      "size_mb": 18
+    }
+  ]
+}
